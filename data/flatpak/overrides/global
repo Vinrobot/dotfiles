@@ -1,0 +1,6 @@
+[Context]
+shared=!ipc;!network;
+sockets=!cups;!fallback-x11;!gpg-agent;!inherit-wayland-socket;!pcsc;!pulseaudio;!session-bus;!ssh-auth;!system-bus;!wayland;!x11;
+devices=!all;!dri;!input;!kvm;!shm;!usb;
+features=!bluetooth;!canbus;!devel;!multiarch;!per-app-dev-shm;
+filesystems=!host:reset;!host;

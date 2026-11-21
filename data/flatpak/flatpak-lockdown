@@ -1,0 +1,17 @@
+#!/usr/bin/env zsh
+
+set -euo pipefail
+
+values() {
+  (flatpak override --user "--$1=x" 2>&1 >/dev/null || true) | sed -n '/are: /{s/.*are: //;s/,//g;p}'
+}
+
+args=(--user --nofilesystem=host:reset)
+for v in $(values share);  do args+=("--unshare=$v");  done
+for v in $(values socket); do args+=("--nosocket=$v"); done
+for v in $(values device); do args+=("--nodevice=$v"); done
+for v in $(values allow);  do args+=("--disallow=$v"); done
+
+set -x
+
+flatpak override "${args[@]}"

@@ -10,4 +10,5 @@ ln -rsT .dotfiles/config/zsh .config/zsh
 ln -rsT .dotfiles/config/wget .config/wget
 ln -rsT .dotfiles/config/helix .config/helix
 ln -rsT .dotfiles/config/zsh/.zshenv .zshenv
+ln -rsT .dotfiles/data/flatpak/overrides .local/share/flatpak/overrides
 ```

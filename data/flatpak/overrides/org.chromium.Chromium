@@ -1,0 +1,13 @@
+[Context]
+shared=network;ipc;
+sockets=wayland;pulseaudio;
+devices=dri;
+filesystems=xdg-download;
+
+[Session Bus Policy]
+org.freedesktop.Notifications=none
+
+[System Bus Policy]
+org.freedesktop.Avahi=none
+org.freedesktop.UPower=none
+org.bluez=none
